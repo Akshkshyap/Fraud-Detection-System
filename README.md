@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🛡️ FraudGuard AI
 
 ### Machine Learning-Based Financial Transaction Fraud Detection System
