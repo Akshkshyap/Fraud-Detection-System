@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛡️ FraudGuard AI
 
 ### Machine Learning-Based Financial Transaction Fraud Detection System
@@ -227,3 +228,6 @@ Open the local Streamlit application in your browser at port 8501.
 ## Author
 
 **Aksh**
+=======
+# Fraud-Detection-System
+>>>>>>> 033df2b261233ffd6f9c85e3650e2fb6193760a0
